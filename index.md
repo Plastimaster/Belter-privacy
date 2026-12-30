@@ -2,7 +2,7 @@
 
 Effective December 30, 2026
 
-This policy applies to Belter for iPhone and iPad, made by Max Paajanen ("the developer"). Belter does not require an account with its developer, run advertising, or track you across apps and websites. The app does not send your projects, recordings, or imported files to the developer.
+This policy applies to Belter for iPhone and iPad, made by Max Paajanen. Belter does not require an account with its developer, run advertising, or track you across apps and websites. The app does not send your projects, recordings, or imported files to the developer.
 
 ## Your projects and recordings
 
